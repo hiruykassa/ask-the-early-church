@@ -16,6 +16,7 @@ import TopicsIndexPage from './TopicsIndexPage.jsx'
 import SeoJsonLd from './components/SeoJsonLd.jsx'
 import ErrorBoundary from './components/ErrorBoundary.jsx'
 import NotFound from './components/NotFound.jsx'
+import PausedBanner from './components/layout/PausedBanner.jsx'
 import './index.css'
 
 // Guarded because this runs at module scope, *before* createRoot().render().
@@ -46,6 +47,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
       <ThemeProvider>
         <BrowserRouter>
           <SeoJsonLd />
+          <PausedBanner />
           <Routes>
             <Route path="/" element={<App />} />
             <Route path="/read/:workId" element={<ReadPage />} />

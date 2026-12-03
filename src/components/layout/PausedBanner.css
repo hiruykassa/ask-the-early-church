@@ -1,0 +1,16 @@
+.paused-banner {
+  position: relative;
+  z-index: 50;
+  padding: 0.75rem 1rem;
+  text-align: center;
+  font-family: var(--font-ui);
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--text);
+  background: var(--surface);
+  border-bottom: 2px solid var(--gold);
+}
+.paused-banner a {
+  color: var(--link);
+  text-decoration: underline;
+}
